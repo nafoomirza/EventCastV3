@@ -1,9 +1,9 @@
 {
   "expo": {
-    "name": "EventCast",
+    "name": "Trap Runner",
     "slug": "eventcast-snack",
     "version": "1.0.0",
-    "orientation": "portrait",
+    "orientation": "landscape",
     "icon": "./assets/icon.png",
     "splash": {
       "image": "./assets/splash.png",
@@ -11,7 +11,7 @@
       "backgroundColor": "#0f0c29"
     },
     "android": {
-      "package": "com.nafoomirza.eventcast",
+      "package": "com.arcadyum.traprunner",
       "versionCode": 1,
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon-foreground.png",
@@ -19,7 +19,7 @@
       }
     },
     "ios": {
-      "bundleIdentifier": "com.nafoomirza.eventcast",
+      "bundleIdentifier": "com.arcadyum.traprunner",
       "supportsTablet": true
     },
     "updates": {
@@ -33,7 +33,8 @@
     },
     "owner": "nafae",
     "plugins": [
-      "expo-font"
+      "expo-font",
+      "expo-asset"
     ],
     "assetBundlePatterns": [
       "**/*"
